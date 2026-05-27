@@ -1,0 +1,28 @@
+{
+  "name": "lab-2pc-foundry",
+  "version": "1.0.0",
+  "description": "Lab 2PC com registro de decisao em smart contract na Sepolia",
+  "main": "coordinator.js",
+  "scripts": {
+    "bank:a": "node bankA.js",
+    "bank:b": "node bankB.js",
+    "coordinator": "node coordinator.js",
+    "build:contract": "forge build",
+    "deploy:sepolia": "forge script script/DeployCommitLog.s.sol:DeployCommitLog --rpc-url $SEPOLIA_RPC_URL --private-key $PRIVATE_KEY --broadcast"
+  },
+  "keywords": [
+    "2pc",
+    "foundry",
+    "sepolia",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5"
+  },
+  "overrides": {
+    "ws": "^8.20.1"
+  }
+}
